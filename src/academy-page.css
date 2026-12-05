@@ -1,0 +1,361 @@
+/* Professional Academy content, using the existing editorial design language. */
+html {
+  scroll-padding-top: 116px;
+}
+.header-inner {
+  height: 100px;
+}
+.brand-logo {
+  width: 244px;
+  height: auto;
+}
+.header .brand-logo {
+  width: 180px;
+}
+.footer-about .brand {
+  transform: none;
+  max-width: 100%;
+}
+.footer-about .brand-logo {
+  max-width: 100%;
+  mix-blend-mode: multiply;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+.academy-page .hero h1 {
+  font-size: clamp(36px, 4.2vw, 64px);
+  max-width: 610px;
+}
+.academy-page .hero h1 > span {
+  white-space: normal;
+}
+.academy-page .hero-copy > .eyebrow {
+  font-size: 10px;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+.academy-page .academy-strapline {
+  max-width: none;
+  font-size: 14px;
+  line-height: 1.9;
+  color: var(--primary);
+}
+.academy-prose,
+.purpose-card p,
+.objectives-list p,
+.membership-next p {
+  font-size: 16px;
+  line-height: 1.85;
+  color: var(--muted);
+}
+.academy-prose p + p {
+  margin-top: 19px;
+}
+.welcome-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 75px;
+}
+.welcome-grid .section-heading {
+  align-items: start;
+  margin: 0;
+}
+.purpose-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 48px;
+}
+.purpose-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 32px;
+}
+.purpose-card h3 {
+  font-size: 25px;
+  font-weight: 500;
+  letter-spacing: -0.7px;
+  margin: 12px 0 15px;
+}
+.objectives-section {
+  padding: 0 0 79px;
+}
+.objectives-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 48px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.objectives-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+}
+.objective-number {
+  color: var(--primary);
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+.membership-section {
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.membership-intro {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 75px;
+  align-items: end;
+  margin-bottom: 32px;
+}
+.membership-intro .section-heading {
+  margin: 0;
+}
+.membership-label {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 17px;
+}
+.membership-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.membership-card {
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--white);
+}
+.membership-index {
+  font-size: 11px;
+  color: var(--muted);
+}
+.membership-card h3 {
+  margin-top: 28px;
+  font-size: 18px;
+  font-weight: 500;
+}
+.membership-postnominal {
+  display: block;
+  margin-top: 9px;
+  font-size: 31px;
+  font-weight: 450;
+  letter-spacing: -1px;
+  color: var(--primary);
+}
+.membership-next {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 36px;
+  margin-top: 27px;
+}
+.membership-next p {
+  font-size: 14px;
+  max-width: 720px;
+}
+.membership-next .text-link {
+  flex-shrink: 0;
+}
+.academy-page .academy-copy > p {
+  max-width: none;
+  font-size: 16px;
+}
+.academy-copy .text-link {
+  margin-top: 15px;
+}
+.research-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 100px;
+  align-items: center;
+}
+.research-copy .text-link {
+  margin-top: 23px;
+}
+.research-note {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 23px;
+  padding: 40px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: 9px 10px 0 var(--surface-strong);
+  transform: rotate(2deg);
+  color: var(--primary);
+}
+.research-note p {
+  font-family: var(--font-heading);
+  font-size: 26px;
+  font-weight: 450;
+  letter-spacing: -0.8px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.research-rule {
+  width: 48px;
+  height: 1px;
+  background: var(--primary);
+}
+.community-band .contact-band-inner > div {
+  max-width: 800px;
+}
+.community-band p {
+  margin-top: 18px;
+  color: var(--on-dark);
+  font-size: 15px;
+  line-height: 1.85;
+  max-width: 720px;
+}
+.community-band .button {
+  flex-shrink: 0;
+}
+.standards-grid {
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  gap: 26px;
+}
+.standards-grid > svg {
+  color: var(--primary);
+  margin-top: 8px;
+}
+.standards-section .section-heading h2 {
+  font-size: 29px;
+}
+.standards-section .section-heading {
+  margin-bottom: 20px;
+}
+.standards-section .academy-prose {
+  max-width: 1010px;
+  font-size: 14px;
+}
+@media (max-width: 1000px) {
+  .header-inner {
+    height: 88px;
+    gap: 20px;
+  }
+  .header .brand-logo {
+    width: 160px;
+  }
+  .header .navigation {
+    gap: 14px;
+  }
+  .welcome-grid,
+  .membership-intro {
+    gap: 35px;
+  }
+  .membership-card {
+    padding: 21px;
+  }
+  .membership-next {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .research-grid {
+    gap: 45px;
+  }
+  .research-note {
+    padding: 28px;
+  }
+  .community-band .contact-band-inner {
+    align-items: start;
+    flex-direction: column;
+  }
+}
+@media (max-width: 700px) {
+  html {
+    scroll-padding-top: 104px;
+  }
+  .header-inner {
+    height: 88px;
+  }
+  .header .brand-logo {
+    width: 160px;
+    max-width: calc(100vw - 100px);
+  }
+  .header .navigation {
+    top: 88px;
+    gap: 3px;
+  }
+  .academy-page .hero h1 {
+    font-size: clamp(36px, 8.5vw, 57px);
+  }
+  .academy-page .hero-copy > .eyebrow {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+  .academy-page .academy-strapline {
+    font-size: 12px;
+  }
+  .welcome-grid,
+  .membership-intro,
+  .purpose-grid,
+  .objectives-list,
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
+  .welcome-grid,
+  .membership-intro {
+    gap: 22px;
+  }
+  .purpose-grid {
+    gap: 15px;
+    margin-top: 30px;
+  }
+  .purpose-card {
+    padding: 25px;
+  }
+  .objectives-section {
+    padding-bottom: 55px;
+  }
+  .objectives-list li {
+    gap: 15px;
+    padding: 19px 0;
+  }
+  .membership-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .membership-card {
+    padding: 20px;
+  }
+  .membership-card h3 {
+    margin-top: 22px;
+    font-size: 16px;
+  }
+  .membership-postnominal {
+    font-size: 28px;
+  }
+  .research-grid {
+    gap: 36px;
+  }
+  .research-note {
+    margin: 0 14px 6px 4px;
+  }
+  .standards-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .standards-section .section-heading h2 {
+    font-size: 26px;
+  }
+}

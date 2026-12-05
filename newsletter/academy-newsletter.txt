@@ -1,0 +1,77 @@
+News, ideas and opportunities from the Academy of Surgical Podiatry.
+
+THE ACADEMY BRIEF View in browser ({{Weblink}})
+
+EDUCATION | RESEARCH | PROFESSIONAL DEVELOPMENT
+
+[MONTH YEAR] / ACADEMY NEWS
+
+Knowledge shared.
+Practice advanced.
+
+{{#if first_name}}Hello {{first_name}},{{else}}Hello,{{/if}}
+
+Welcome to the Academy Brief. A space for news, ideas and opportunities across surgical podiatry and foot and ankle healthcare.
+
+IN FOCUS
+
+A shared commitment.
+A stronger profession.
+
+The Academy is being established to bring colleagues together through education, scholarship and multidisciplinary collaboration. Discover our vision and the community we are developing.
+
+Explore the Academy → (https://academyofsurgicalpodiatry.co.uk/about)
+
+FROM ACROSS THE ACADEMY
+
+01 EDUCATION & CPD
+
+Learning with purpose
+
+Explore our proposed course areas and our approach to relevant learning and responsible clinical development.
+
+Explore education → (https://academyofsurgicalpodiatry.co.uk/education)
+
+02 RESEARCH & SCHOLARSHIP
+
+Better questions.
+Shared knowledge.
+
+Find out how research, clinical audit and academic collaboration can contribute to evidence-informed healthcare.
+
+Explore research → (https://academyofsurgicalpodiatry.co.uk/research)
+
+RECOGNITION & CONTRIBUTION
+
+Find your membership pathway
+
+Affiliate AfASP · Associate AASP
+Member MASP · Fellow FASP
+
+Explore the proposed pathways → (https://academyofsurgicalpodiatry.co.uk/membership)
+
+CONNECT. CONTRIBUTE. DEVELOP.
+
+Your experience.
+Our shared future.
+
+Interested in contributing to education, research or our proposed multidisciplinary faculty? We would like to hear from you.
+
+Connect with the Academy → (https://academyofsurgicalpodiatry.co.uk/contact#interest)
+
+Academy of Surgical Podiatry
+
+Education | Research | Professional Development
+
+info@academyofsurgicalpodiatry.co.uk (mailto:info@academyofsurgicalpodiatry.co.uk)
+
+Membership and educational activities do not confer statutory registration or an independent extension of clinical scope.
+
+You are receiving this newsletter because you opted in to Academy news and programme updates.
+
+{{Sender_Name}}
+{{Sender_Address}}
+{{Sender_City}} {{Sender_State}} {{Sender_Zip}}
+{{Sender_Country}}
+
+Unsubscribe ({{{unsubscribe}}}) · Email preferences ({{{unsubscribe_preferences}}}) · Privacy (https://academyofsurgicalpodiatry.co.uk/privacy)

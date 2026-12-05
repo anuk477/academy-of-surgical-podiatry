@@ -1,0 +1,17 @@
+{
+  "id": "1b3f4c2f-dcdb-4a64-ba5e-6c781a44dde2",
+  "name": "The Academy Brief | ASP Newsletter",
+  "editor": "code",
+  "subject": "The Academy Brief | News, learning and collaboration",
+  "checks": {
+    "logoPresent": true,
+    "unsubscribePresent": true,
+    "plainTextPresent": true,
+    "exactHtml": true,
+    "compactLogo": true,
+    "plainTextUnchanged": true
+  },
+  "htmlSha256": "4713dd220c4b690c140e196e4729e1109fbf911640b79a33ed6905cd6cf0bb70",
+  "savedAt": "2026-12-05T11:21:29.420Z",
+  "campaignsSent": 0
+}

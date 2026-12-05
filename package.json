@@ -1,0 +1,23 @@
+{
+  "name": "academy-of-surgical-podiatry",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "node scripts/build-studio-template.mjs && vite build && node scripts/finalize-build.mjs",
+    "preview": "vite preview --host 0.0.0.0",
+    "newsletter:draft": "node scripts/create-newsletter-draft.mjs",
+    "studio:check": "node scripts/check-studio.mjs",
+    "studio:package": "node scripts/package-studio.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {
+    "vite": "^7.2.2",
+    "@vitejs/plugin-react": "^5.1.0"
+  }
+}
