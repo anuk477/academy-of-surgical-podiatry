@@ -241,7 +241,7 @@ try:
         except (urllib.error.URLError, ConnectionError): time.sleep(0.1)
     else: raise AssertionError('PHP test server did not start')
 
-    valid = dict(fullName='Test User', email='test@example.com', profession='ODP', interest='research', message='', marketingConsent=False, website='', **{'cf-turnstile-response': 'fresh-token'})
+    valid = dict(fullName='Test User', email='test@example.com', profession='Advanced nurse', interest='research', message='', marketingConsent=False, website='', **{'cf-turnstile-response': 'fresh-token'})
     if REAL_TURNSTILE:
         assert SERVE, 'Real verification is for browser tests only.'
         print(f'Real Turnstile / loopback SMTP browser server: {origin}/contact#interest', flush=True)

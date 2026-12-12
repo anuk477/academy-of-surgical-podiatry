@@ -111,7 +111,7 @@ function ContentPage({ path, page }) {
         <div className="handbook-details">
           <span className="eyebrow">ACADEMY DOCUMENTS</span>
           <h2 id="handbook-heading">Governance &amp; Membership Handbook</h2>
-          <p className="handbook-metadata">Version 0.4 | November 2026 | PDF | 8 pages | 486 KB</p>
+          <p className="handbook-metadata">Version 0.4 | November 2026 | PDF | 8 pages | 490 KB</p>
           <div className="handbook-actions">
             <a className="button button-primary" href="/documents/asp-governance-membership-handbook-2026.pdf" target="_blank" rel="noopener noreferrer">View handbook <ExternalLink size={16} aria-hidden="true" /><span className="sr-only"> (PDF, opens in a new tab)</span></a>
             <a className="button button-outline" href="/documents/asp-governance-membership-handbook-2026.pdf" download="ASP_Governance_Membership_Handbook_2026.pdf">Download PDF <Download size={16} aria-hidden="true" /></a>

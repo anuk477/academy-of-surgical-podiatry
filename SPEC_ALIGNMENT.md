@@ -40,7 +40,7 @@ The form shows a reference and confirmation only after the mail server accepts t
 - Production build succeeds and generates 11 page documents (eight main destinations plus Privacy, Website terms and Accessibility).
 - Direct main-page URLs return HTTP 200 with route-specific document titles.
 - The 36 substantial public-copy passages checked against the PDF match after case and punctuation normalisation; all four pillar descriptions are present.
-- Subsequent user-requested clarification expands Operating Department Practitioners (ODPs) and Foot Health Practitioners (FHPs) at first use on the home and membership pages.
+- The home and membership pages explicitly include advanced nurses in the relevant profession lists.
 - Browser review confirmed every main page renders with one main heading and the correct active-navigation state, without horizontal overflow on desktop or at 375px.
 - Contact review covers the activated email, profession field, optional message, unchecked separate marketing choice, usable fields and contextual topic selection.
 - IONOS SMTP authentication succeeded and accepted one clearly labelled real delivery test. Isolated TLS SMTP integration checks cover validation, header injection, fixed recipient, Reply-To, consent, rate limits, provider failure and recovery.

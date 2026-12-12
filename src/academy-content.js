@@ -5,7 +5,7 @@ export const academy = {
   strapline: "Education | Research | Professional Development",
   welcome: [
     "The Academy of Surgical Podiatry (ASP) is an independent professional membership and educational organisation being established to advance surgical podiatry through education, clinical development, research, scholarship and multidisciplinary collaboration.",
-    "We bring together podiatrists, doctors, nurses, physiotherapists, Operating Department Practitioners (ODPs), other allied health professionals, Foot Health Practitioners (FHPs), academics and researchers with a shared interest in foot and ankle healthcare.",
+    "We bring together podiatrists, doctors, nurses (including advanced nurses), physiotherapists, other allied health professionals, academics and researchers with a shared interest in foot and ankle healthcare.",
   ],
   pillars: [
     { title: "Education & CPD", text: "Relevant learning and responsible clinical development.", href: "/education" },
@@ -14,10 +14,10 @@ export const academy = {
     { title: "Multidisciplinary collaboration", text: "Shared expertise, mentorship and future educational opportunities.", href: "/faculty" },
   ],
   grades: [
-    { name: "Affiliate", postNominal: "AfASP", text: "Open to Foot Health Practitioners (FHPs), podiatrists, doctors, physiotherapists, nurses, Operating Department Practitioners (ODPs), radiographers, other allied health professionals, academics, researchers and relevant healthcare students. No surgical qualification is required." },
+    { name: "Affiliate", postNominal: "AfASP", text: "Open to podiatrists, doctors, physiotherapists, nurses (including advanced nurses), radiographers, other allied health professionals, academics, researchers and relevant healthcare students. No surgical qualification is required." },
     { name: "Associate", postNominal: "AASP", text: "For those developing relevant knowledge through structured CPD, postgraduate education or equivalent evidence, including early-career healthcare professionals." },
-    { name: "Member", postNominal: "MASP", text: "For substantive achievement through relevant clinical education, surgical training, research, teaching or an experienced practitioner portfolio. Medical routes include core surgical and internal medicine trainees, specialty trainees, specialty doctors and GPs. Specialist physiotherapists, nurses, ODPs and radiographers may also apply, subject to verified credentials and relevant achievement." },
-    { name: "Fellow", postNominal: "FASP", text: "A selective distinction recognising advanced professional standing and sustained, substantial contribution. Consultants, consultant physiotherapists, consultant nurses, senior theatre nurses, advanced ODPs, senior academics and equivalent professionals may apply. Normally two independent indicators are required; seniority alone does not confer Fellowship." },
+    { name: "Member", postNominal: "MASP", text: "For substantive achievement through relevant clinical education, surgical training, research, teaching or an experienced practitioner portfolio. Medical routes include core surgical and internal medicine trainees, specialty trainees, specialty doctors and GPs. Specialist physiotherapists, nurses (including advanced nurses) and radiographers may also apply, subject to verified credentials and relevant achievement." },
+    { name: "Fellow", postNominal: "FASP", text: "A selective distinction recognising advanced professional standing and sustained, substantial contribution. Consultants, consultant physiotherapists, consultant nurses, senior theatre nurses, advanced nurses, senior academics and equivalent professionals may apply. Normally two independent indicators are required; seniority alone does not confer Fellowship." },
   ],
   pathway: "Affiliate (AfASP) | Associate (AASP) | Member (MASP) | Fellow (FASP). Direct entry to the appropriate grade is proposed, subject to eligibility and assessment.",
   join: "Register your interest in membership, education, research or contributing to our proposed faculty.",
