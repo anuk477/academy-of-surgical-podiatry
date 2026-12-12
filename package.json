@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "node scripts/build-studio-template.mjs && vite build && node scripts/finalize-build.mjs",
+    "build:pages": "vite build --mode github-pages && node scripts/finalize-build.mjs --github-pages",
     "preview": "vite preview --host 0.0.0.0",
     "newsletter:draft": "node scripts/create-newsletter-draft.mjs",
     "studio:check": "node scripts/check-studio.mjs",

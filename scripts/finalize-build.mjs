@@ -2,6 +2,7 @@ import { readFile, writeFile, mkdir, cp } from "node:fs/promises";
 import { academy, pages } from "../src/academy-content.js";
 import { siteConfig } from "../src/site-config.js";
 
+const githubPages = process.argv.includes("--github-pages");
 const template = await readFile(new URL("../dist/index.html", import.meta.url), "utf8");
 const escape = text => text.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
 for (const [path, page] of Object.entries({ "/": { title: "Advancing excellence", intro: academy.welcome }, ...pages })) {
@@ -16,9 +17,11 @@ for (const [path, page] of Object.entries({ "/": { title: "Advancing excellence"
   await mkdir(directory, { recursive: true });
   await writeFile(new URL("index.html", directory), html);
   // Also support hosts (including Vite preview) that resolve clean URLs to .html.
-  if (path !== "/") await writeFile(new URL(`../dist/${path.slice(1)}.html`, import.meta.url), html);
+  if (!githubPages && path !== "/") await writeFile(new URL(`../dist/${path.slice(1)}.html`, import.meta.url), html);
 }
 console.log(`Prepared ${Object.keys(pages).length + 1} directly addressable pages with titles and canonical URLs.`);
-await cp(new URL("../server/php/api/", import.meta.url), new URL("../dist/api/", import.meta.url), { recursive: true });
-await cp(new URL("../server/php/lib/", import.meta.url), new URL("../dist/api/_lib/", import.meta.url), { recursive: true });
-console.log("Included the PHP enquiry endpoint and mail library for IONOS Web Hosting.");
+if (!githubPages) {
+  await cp(new URL("../server/php/api/", import.meta.url), new URL("../dist/api/", import.meta.url), { recursive: true });
+  await cp(new URL("../server/php/lib/", import.meta.url), new URL("../dist/api/_lib/", import.meta.url), { recursive: true });
+  console.log("Included the PHP enquiry endpoint and mail library for IONOS Web Hosting.");
+}

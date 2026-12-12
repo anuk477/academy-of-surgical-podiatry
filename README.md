@@ -18,6 +18,10 @@ npm run preview
 
 The production website is generated in `dist/`, including its PHP enquiry endpoint. Deploy to Standard IONOS Web Hosting with PHP 8.2 or later. See [IONOS_DEPLOYMENT.md](IONOS_DEPLOYMENT.md) for upload and mail configuration. No production deployment or DNS changes have been made.
 
+## GitHub Pages
+
+The GitHub Actions workflow publishes the static website from `main` to [GitHub Pages](https://anuk477.github.io/academy-of-surgical-podiatry/). Run `npm run build:pages` to build that version locally. It uses email for enquiries. The online enquiry form and Newsletter Studio require the IONOS build and PHP hosting.
+
 ## Client newsletter app
 
 Open [Newsletter Studio](http://localhost:5173/studio/) with the local server running. The password-protected client app uses the Academy email design with editable text fields, saved drafts, desktop/mobile preview, actual attached files, mailing-list/segment selection, verified senders, unsubscribe settings, test emails and scheduling. The password comes from private `ASP_STUDIO_PASSWORD`; the SendGrid key stays on the server.
