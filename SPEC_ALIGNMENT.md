@@ -15,7 +15,7 @@ Source: `Academy website bits .pdf`, founding edition, December 2026. Public con
 | Faculty | Contribution areas, future specialties, independent appointment criteria and clinical-placement/trainer safeguards; no unconfirmed faculty profiles |
 | Governance | Proposed structure, professional responsibilities, complete regulatory-independence statement and policy-adoption status |
 | Governance handbook | Updated eight-page Governance & Membership Handbook, version 0.4 (November 2026), available to view or download; supplied logo added to the cover and user-requested Draft, committee-review labels and cover discussion/approval sentence removed from the linked copy |
-| Contact | Activated general-enquiries address confirmed by user: `info@academyofsurgicalpodiatry.co.uk`; specified form fields, optional message, sensitive-information notice and registration/application distinction |
+| Contact | Activated general-enquiries address confirmed by user: `info@academyofsurgicalpodiatry.co.uk`; specified form fields and optional message |
 | Branding | Supplied official logo; navy `#10233F`, gold `#C9A565`, white main backgrounds; existing editorial typography retained |
 | Accessibility | Semantic navigation/headings, active-page state, labels, keyboard focus, responsive menu and reduced-motion support; skip link removed at the user's request |
 | Footer | Academy name, education/research/professional-development strapline, Privacy, Website terms and Contact; Accessibility added |

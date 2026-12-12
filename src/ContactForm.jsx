@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from "react";
-import { Mail, ShieldCheck } from "lucide-react";
+import { Mail } from "lucide-react";
 import { interestOptions } from "./academy-content.js";
 import { siteConfig } from "./site-config.js";
 import TurnstileVerification from "./TurnstileVerification.jsx";
@@ -85,7 +85,6 @@ export default function ContactForm() {
   return <section className="spec-block contact-block" id="interest" aria-labelledby="interest-heading">
     <div><h2 id="interest-heading">Register your interest</h2><p className="contact-status">Tell us about your interests and send your enquiry directly to the Academy.</p></div>
     <div>
-      <div className="interest-notice"><ShieldCheck size={20} aria-hidden="true" /><div><p>Please do not include patient-identifiable information or sensitive clinical information in your enquiry.</p><p>Registering interest is not a membership application or course booking.</p></div></div>
       {status === "sent" ? <div className="interest-result" aria-labelledby="interest-result-heading">
         <h3 id="interest-result-heading" tabIndex="-1" ref={resultHeading}>Thank you for your enquiry</h3>
         <p role="status">Your expression of interest has been sent to the Academy. We will contact you about your enquiry.</p>
